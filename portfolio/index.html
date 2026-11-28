@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of a Java full stack developer">
+  <title>Your Name | Java Full Stack Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a href="#home" class="logo">Your<span>Name</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeBtn" class="icon-btn" aria-label="Switch theme">◐</button>
+        <button id="menuBtn" class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <div>
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>Your Name</h1>
+        <h2><span id="typing">Java Full Stack Developer</span><span class="cursor">|</span></h2>
+        <p class="lead">I build web applications with Java, Spring Boot, React and MySQL.</p>
+        <div class="buttons">
+          <a href="#projects" class="btn">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+      <pre class="code-card"><code>public class Developer {
+  String name = "Your Name";
+  String[] stack = {
+    "Java", "Spring Boot",
+    "React", "MySQL"
+  };
+}</code></pre>
+    </section>
+
+    <section id="about" class="section container reveal">
+      <h3 class="title">About Me</h3>
+      <p class="about-text">
+        I am a developer interested in building complete web applications, from
+        responsive user interfaces to backend APIs and databases.
+        Replace this text with your education, experience and goals.
+      </p>
+    </section>
+
+    <section id="skills" class="section container reveal">
+      <h3 class="title">My Skills</h3>
+      <div class="grid">
+        <article class="card">
+          <h4>Frontend</h4>
+          <ul class="tags">
+            <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h4>Backend</h4>
+          <ul class="tags">
+            <li>Java</li><li>Spring Boot</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h4>Database</h4>
+          <ul class="tags">
+            <li>MySQL</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section container reveal">
+      <h3 class="title">Projects</h3>
+      <p class="note">Sample ideas: replace these with projects you have built.</p>
+      <div class="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="frontend">Frontend</button>
+        <button class="filter" data-filter="fullstack">Full Stack</button>
+      </div>
+      <div class="grid">
+        <article class="card project" data-category="fullstack">
+          <h4>Student Management System</h4>
+          <p>Add, update and search student records.</p>
+          <ul class="tags"><li>Spring Boot</li><li>React</li><li>MySQL</li></ul>
+          <a href="https://github.com/" target="_blank" rel="noopener">View code →</a>
+        </article>
+        <article class="card project" data-category="fullstack">
+          <h4>E-Commerce Store</h4>
+          <p>Product listing, cart and order management.</p>
+          <ul class="tags"><li>Java</li><li>Spring Boot</li><li>MySQL</li></ul>
+          <a href="https://github.com/" target="_blank" rel="noopener">View code →</a>
+        </article>
+        <article class="card project" data-category="frontend">
+          <h4>To-Do App</h4>
+          <p>A simple task manager with a clean interface.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <a href="https://github.com/" target="_blank" rel="noopener">View code →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section container reveal">
+      <h3 class="title">Contact Me</h3>
+      <form id="contactForm" class="form">
+        <label for="name">Name</label>
+        <input id="name" type="text" required>
+        <label for="email">Email</label>
+        <input id="email" type="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+        <p id="formStatus" role="status"></p>
+      </form>
+      <p class="socials">
+        <a href="mailto:you@example.com">Email</a>
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Your Name. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
